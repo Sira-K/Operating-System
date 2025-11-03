@@ -1,0 +1,8 @@
+    Finished `release` profile [optimized] target(s) in 0.18s
+     Running `/home/sira-k/Desktop/operating system/fedavg-distributed/target/release/server`
+[2m2025-11-03T08:19:37.151619Z[0m [32m INFO[0m [2mserver[0m[2m:[0m Initializing Federated Learning Server...
+[2m2025-11-03T08:19:37.151698Z[0m [32m INFO[0m [2mserver[0m[2m:[0m Loading MNIST test dataset...
+[2m2025-11-03T08:19:37.742867Z[0m [32m INFO[0m [2mserver[0m[2m:[0m Server listening on 0.0.0.0:3000
+[2m2025-11-03T08:19:46.922458Z[0m [32m INFO[0m [2mserver[0m[2m:[0m Initializing model: mnist
+[2m2025-11-03T08:19:46.922706Z[0m [32m INFO[0m [2mserver[0m[2m:[0m Model mnist initialized
+[2m2025-11-03T08:19:46.961726Z[0m [32m INFO[0m [2mserver[0m[2m:[0m Starting 5 training rounds for model mnist
