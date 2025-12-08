@@ -132,7 +132,7 @@ impl ClientState {
         let resp: RegisterResponse = self.http_client.post(&url).json(&req).send()?.json()?;
 
         if resp.success {
-            info!("✅ {}", resp.message);
+            info!(" {}", resp.message);
             Ok(())
         } else {
             anyhow::bail!("Registration failed: {}", resp.message)
@@ -239,7 +239,7 @@ impl ClientState {
 
         let final_accuracy = self.test_model(&trainable_model)?;
         info!(
-            "✅ Local training complete. Final accuracy: {:.2}%",
+            " Local training complete. Final accuracy: {:.2}%",
             100. * final_accuracy
         );
 
@@ -274,7 +274,7 @@ impl ClientState {
         let resp: UpdateModelResponse = self.http_client.post(&url).json(&req).send()?.json()?;
 
         if resp.success {
-            info!("✅ Model submitted successfully");
+            info!(" Model submitted successfully");
             Ok(())
         } else {
             anyhow::bail!("Submission failed: {}", resp.message)
